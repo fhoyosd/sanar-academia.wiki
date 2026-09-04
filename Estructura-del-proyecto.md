@@ -29,12 +29,13 @@ sanar-academia/
 ├── crear_admin.py
 ├── requirements.txt
 └── run.py
+```
 
-Directorio `app`
+**Directorio** `app`
 
 Contiene la mayor parte de la lógica de la aplicación.
 
-Directorio `models`
+**Directorio** `models`
 
 Contiene la definición de las entidades de la base de datos.
 
@@ -46,7 +47,7 @@ Actualmente se encuentran modelos relacionados con:
 - Eventos.
 - Partidos.
 - Pagos.
-Directorio `routes`
+**Directorio** `routes`
 
 Contiene las rutas y controladores de la aplicación.
 
@@ -62,24 +63,24 @@ Gestiona el inicio y cierre de sesión.
 
 Contiene las rutas generales de la aplicación.
 
-Directorio `templates`
+**Directorio** `templates`
 
 Contiene las plantillas HTML utilizadas para construir la interfaz.
 
 También incluye vistas específicas para el módulo administrativo.
 
-Archivo `__init__.py`
+**Archivo** `__init__.py`
 
 Se encarga de inicializar la aplicación Flask y configurar componentes como SQLAlchemy.
 
-Archivo `run.py`
+**Archivo** `run.py`
 
 Es el punto principal de ejecución de la aplicación.
 
-Archivo `crear_admin.py`
+**Archivo** `crear_admin.py`
 
 Contiene un script destinado a generar un usuario administrador inicial.
 
-Archivo `requirements.txt`
+**Archivo** `requirements.txt`
 
 Contiene las dependencias necesarias para ejecutar el proyecto.
