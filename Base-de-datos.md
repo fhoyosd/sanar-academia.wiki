@@ -1,73 +1,145 @@
+# Base de datos
+
+## Tecnología
+
+La aplicación utiliza SQLite mediante SQLAlchemy.
+
+## Entidades principales
+
+### Usuario
+
+Representa los usuarios que pueden acceder a la plataforma.
+
+Información principal:
+
+- Identificador.
+- Nombre de usuario.
+- Contraseña.
+- Rol.
+- Nombre completo.
+
+Un usuario puede actuar como:
+
+- Administrador.
+- Entrenador.
+- Acudiente.
 
 ---
 
-# 💻 Página: Tecnologías utilizadas
+### Categoría
 
-```markdown
-# Tecnologías utilizadas
+Representa un grupo o categoría deportiva.
 
-## Backend
+Información principal:
 
-### Python
+- Identificador.
+- Nombre.
+- Entrenador asignado.
 
-Python es el lenguaje principal utilizado para desarrollar la lógica de la aplicación.
+Una categoría puede tener:
 
-### Flask
+- Varios jugadores.
+- Varios eventos.
 
-Flask es el framework utilizado para construir la aplicación web.
+---
 
-Sus principales funciones dentro del proyecto incluyen:
+### Jugador
 
-- Creación de rutas.
-- Procesamiento de solicitudes HTTP.
-- Renderizado de plantillas.
-- Gestión de sesiones.
-- Organización modular mediante Blueprints.
+Representa a un estudiante de la escuela de fútbol.
 
-### Flask-SQLAlchemy
+Información principal:
 
-Flask-SQLAlchemy permite gestionar la comunicación entre la aplicación y la base de datos mediante un ORM.
+- Identificador.
+- Nombre.
+- Fecha de nacimiento.
+- Estatura.
+- Peso.
+- Posición.
+- Acudiente.
+- Categoría.
 
-## Base de datos
+Un jugador puede tener:
 
-### SQLite
+- Varios pagos.
+- Participación en partidos.
 
-SQLite es la tecnología utilizada para almacenar la información de la aplicación.
+---
 
-Esta base de datos almacena entidades relacionadas con:
+### Evento
 
-- Usuarios.
-- Jugadores.
-- Categorías.
-- Eventos.
-- Partidos.
-- Pagos.
+Representa una actividad deportiva.
 
-## Frontend
+Información principal:
 
-### HTML
+- Identificador.
+- Tipo.
+- Fecha y hora.
+- Lugar.
+- Categoría.
 
-Utilizado para construir la estructura de las páginas web.
+Un evento puede estar relacionado con un partido.
 
-### JavaScript
+---
 
-Utilizado para agregar funcionalidades e interactividad en el lado del cliente.
+### Partido
 
-### Bootstrap
+Representa un encuentro deportivo.
 
-Utilizado para facilitar la construcción de una interfaz responsive y visualmente organizada.
+Información principal:
 
-## Gestión de variables de entorno
+- Identificador.
+- Evento asociado.
+- Equipo rival.
+- Resultado.
 
-### Python-dotenv
+También permite almacenar estadísticas de los jugadores.
 
-Se utiliza para cargar variables de entorno desde archivos de configuración.
+---
 
-Actualmente se contempla el uso de variables como:
+### Pago
 
-- `SECRET_KEY`
-- `DATABASE_URL`
+Representa una obligación o transacción económica asociada a un jugador.
 
-## APIs externas
+Información principal:
 
-Actualmente el proyecto no utiliza APIs externas.
+- Identificador.
+- Mes.
+- Monto.
+- Estado.
+- Comprobante.
+- Fecha de pago.
+- Jugador.
+
+Los posibles estados contemplados incluyen:
+
+- Pendiente.
+- Pagado.
+- Atrasado.
+
+---
+
+# Relaciones principales
+
+```text
+Usuario (Acudiente)
+        │
+        │ 1
+        │
+        ▼
+      Jugador
+        │
+        ├──────────► Pago
+        │
+        ▼
+    Categoría
+        │
+        ▼
+      Evento
+        │
+        ▼
+      Partido
+
+Usuario (Entrenador)
+        │
+        ▼
+    Categoría
