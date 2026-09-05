@@ -1,3 +1,3 @@
 # SANAR Wiki
 
-(Uno)[Uno1]
+[Uno1](Uno)
