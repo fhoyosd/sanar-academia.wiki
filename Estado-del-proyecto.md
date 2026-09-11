@@ -1,4 +1,3 @@
-
 ---
 
 # 📊 Página: Estado del proyecto
