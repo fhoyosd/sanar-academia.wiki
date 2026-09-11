@@ -1,5 +1,6 @@
 # Barra de navegación
 
+* [[Home]]
 * [[Descripción del proyecto]]
 * [[Objetivos del sistema]]
 * [[Arquitectura del sistema]]
