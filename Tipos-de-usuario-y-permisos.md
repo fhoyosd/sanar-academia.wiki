@@ -3,7 +3,7 @@
 
 # 👥 Página: Tipos de usuario y permisos
 
-```markdown
+markdown
 # Tipos de usuario y permisos
 
 La plataforma contempla tres tipos principales de usuarios.
