@@ -2,7 +2,6 @@
 
 # 📊 Página: Estado del proyecto
 
-```markdown
 # Estado del proyecto
 
 ## Estado actual
