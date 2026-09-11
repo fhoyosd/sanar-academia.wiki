@@ -7,6 +7,7 @@
 * [[Tecnologías utilizadas]]
 * [[Instalación y configuración]]
 * [[Estructura del proyecto]]
+* [[Requerimientos funcionales y no funcionales]]
 * [[Tipos de usuario y permisos]]
 * [[Funcionalidades del sistema]]
 * [[Base de datos]]
