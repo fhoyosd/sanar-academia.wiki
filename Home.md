@@ -17,21 +17,3 @@ El sistema cuenta con diferentes tipos de usuarios, cada uno con funcionalidades
 ## 🎯 Propósito de la plataforma
 
 La aplicación busca reemplazar procesos manuales y dispersos por una plataforma centralizada que facilite la gestión de la escuela de fútbol y permita realizar un mejor seguimiento a los estudiantes.
-
-## 🧭 Navegación
-
-Para conocer más sobre el proyecto, consulta las siguientes secciones:
-
-- [[Descripción del proyecto]]
-- [[Objetivos del sistema]]
-- [[Arquitectura del sistema]]
-- [[Tecnologías utilizadas]]
-- [[Instalación y configuración]]
-- [[Estructura del proyecto]]
-- [[Tipos de usuario y permisos]]
-- [[Funcionalidades del sistema]]
-- [[Base de datos]]
-- [[Rutas del sistema]]
-- [[Seguridad]]
-- [[Estado del proyecto]]
-- [[Trabajo futuro]]
