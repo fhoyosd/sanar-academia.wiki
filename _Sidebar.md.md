@@ -1,0 +1,15 @@
+# Barra de navegación
+
+* [Descripción del proyecto](Descripción del proyecto)
+* [Objetivos del sistema](Objetivos del sistema)
+* [Arquitectura del sistema](Arquitectura del sistema)
+* [Tecnologías utilizadas](Tecnologías utilizadas)
+* [Instalación y configuración](Instalación y configuración)
+* [Estructura del proyecto](Estructura del proyecto)
+* [Tipos de usuario y permisos](Tipos de usuario y permisos)
+* [Funcionalidades del sistema](Funcionalidades del sistema)
+* [Base de datos](Base de datos)
+* [Rutas del sistema](Rutas del sistema)
+* [Seguridad](Seguridad)
+* [Estado del proyecto](Estado del proyecto)
+* [Trabajo futuro](Trabajo futuro)
