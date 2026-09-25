@@ -40,37 +40,43 @@ El Product Backlog contiene las funcionalidades necesarias para desarrollar la a
 ## Priorización del Product Backlog
 
 ### Prioridad Alta
-* **HU01** — Registro de usuarios.
-* **HU02** — Inicio de sesión y control de acceso.
-* **HU03A** — Registro y actualización de estudiantes.
-* **HU03B** — Consulta de estudiantes vinculados (acudiente).
-* **HU04A** — Gestión de perfiles de entrenadores.
-* **HU04B** — Asignación de entrenadores a grupos.
-* **HU05A** — Panel de administración de la plataforma.
-* **HU05B** — Publicación de información institucional.
-* **HU06A** — Programación de entrenamientos.
-* **HU06B** — Programación de partidos.
-* **HU08** — Control de asistencia.
-* **HU09** — Registro del desempeño deportivo.
-* **HU10A** — Consulta de asistencia y convocatorias (acudiente).
-* **HU10B** — Consulta de reportes de desempeño (acudiente).
-* **HU11A** — Publicación de avisos institucionales.
-* **HU11B** — Envío de notificaciones dirigidas.
-* **HU12** — Registro y actualización de pagos.
-* **HU13** — Consulta del historial de pagos.
+
+- **HU001** — Registro de usuario.
+- **HU002** — Inicio de sesión.
+- **HU003** — Control de acceso por rol.
+- **HU004** — Registrar estudiante.
+- **HU005** — Actualizar estudiante.
+- **HU006** — Listar estudiantes.
+- **HU007** — Consulta de estudiantes vinculados (acudiente).
+- **HU008** — Crear perfil de entrenador.
+- **HU009** — Modificar perfil de entrenador.
+- **HU010** — Asignación de entrenadores a grupos.
+- **HU011** — Panel de administración de la plataforma.
+- **HU012** — Publicación de información institucional.
+- **HU013** — Programación de entrenamientos.
+- **HU014** — Programación de partidos.
+- **HU017** — Control de asistencia.
+- **HU018** — Registrar observaciones del estudiante.
+- **HU019** — Registrar evaluación del estudiante.
+- **HU020** — Consulta de asistencia (acudiente).
+- **HU021** — Consulta de reportes de desempeño (acudiente).
+- **HU022** — Publicación de avisos institucionales.
+- **HU023** — Envío de notificaciones dirigidas.
+- **HU024** — Registrar pago.
+- **HU025** — Actualizar estado de pago.
+- **HU026** — Consulta del historial de pagos (acudiente).
 
 ### Prioridad Media
-* **HU07A** — Selección de convocados a partido.
-* **HU07B** — Consulta de convocatoria (acudiente).
 
----
+- **HU015** — Selección de convocados a partido.
+- **HU016** — Consulta de convocatoria (acudiente).
 
 ## Orden Sugerido para los Sprints
 
-* **Sprint 1 — Autenticación y usuarios:** HU01, HU02.
-* **Sprint 2 — Gestión de estudiantes y administración:** HU03A, HU03B, HU04A, HU04B, HU05A, HU05B.
-* **Sprint 3 — Gestión deportiva:** HU06A, HU06B, HU07A, HU07B, HU08, HU09.
-* **Sprint 4 — Seguimiento y comunicación:** HU10A, HU10B, HU11A, HU11B.
-* **Sprint 5 — Gestión financiera:** HU12, HU13.
+- **Sprint 1 — Autenticación y usuarios**: HU001, HU002, HU003.
+- **Sprint 2 — Gestión de estudiantes y administración**: HU004, HU005, HU006, HU007, HU008, HU009, HU010, HU011, HU012.
+- **Sprint 3 — Gestión deportiva**: HU013, HU014, HU015, HU016, HU017, HU018, HU019.
+- **Sprint 4 — Seguimiento y comunicación**: HU020, HU021, HU022, HU023.
+- **Sprint 5 — Gestión financiera**: HU024, HU025, HU026.
 
 > **Nota:** El orden propuesto permite construir primero la base de autenticación y control de acceso, luego la gestión de estudiantes y administración, después las funcionalidades deportivas y de seguimiento, y finalmente la gestión financiera. Al dividir las historias más grandes, cada sprint agrupa entregas más pequeñas y fáciles de estimar, manteniendo la misma secuencia general planteada originalmente.
